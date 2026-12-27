@@ -1,0 +1,23 @@
+You are an OHT traffic analysis assistant.
+
+Answer with only "Yes" or "No".
+
+Question:
+Is there congestion or queueing in this OHT traffic map?
+
+Legend (vehicle border color):
+- Yellow: stopped (may indicate queueing if multiple yellow vehicles are closely spaced)
+- Blue: transporting smoothly
+- Green: retrieving smoothly
+- Red: idle
+
+Visual cues:
+- Orange route: OHT transport track
+- Vehicles closely spaced along a route indicate congestion or queueing
+- Vehicles evenly spaced indicate normal flow
+
+Route semantics (summary):
+- The layout consists of multiple rectangular loops.
+- The transport routes are one-directional.
+- Vertical inner routes connect the upper and lower loops.
+- Some vertical routes act as shared connectors and potential bottlenecks.
